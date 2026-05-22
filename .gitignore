@@ -1,1 +1,15 @@
+# VS Code
+.vscode/
 .vscode-server/
+
+# SSH keys (никога в git)
+.ssh/
+
+# Node / JS (ако ползваш)
+node_modules/
+
+# Env files (секрети)
+.env
+
+# Logs
+*.log
